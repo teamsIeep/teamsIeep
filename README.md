@@ -6,6 +6,3 @@ feel ‎ free ‎ to ‎ whisper, ‎ sit
 with ‎ me, ‎ ask ‎ to ‎ do ‎ trades,
 <p align="center">
 whatever. ‎ i ‎ don't ‎ bite!
-<br></br>
-<p align="center">
-
