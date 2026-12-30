@@ -8,4 +8,4 @@ with ‎ me, ‎ ask ‎ to ‎ do ‎ trades,
 whatever. ‎ i ‎ don't ‎ bite!
 <br></br>
 <p align="center">
-links ‎ ‎ ‎ ‎    :  ‎   ‎ ‎ ‎ <a href="https://teamsleep.straw.page/">strawpage</a> , <a href="https://nineinchnail.atabook.org/">ata</a>
+
